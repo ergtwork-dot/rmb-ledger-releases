@@ -30,4 +30,4 @@ You can sign out in the app at any time. To remove the app's access completely, 
 
 ## Contact
 
-Questions: open an issue on this repository or contact the app owner directly.
+Questions: contact the app owner directly.
